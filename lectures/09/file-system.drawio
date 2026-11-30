@@ -1,0 +1,94 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/27.0.5 Chrome/134.0.6998.205 Electron/35.3.0 Safari/537.36" version="27.0.5">
+  <diagram name="Page-1" id="9afE0T77XP2WMZx4ooRc">
+    <mxGraphModel dx="1366" dy="962" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fpWWNVyRGe3Ij2_Fmz2Z-1" value="open()&lt;div&gt;read()&lt;/div&gt;&lt;div&gt;write()&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="320" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fpWWNVyRGe3Ij2_Fmz2Z-2" value="обычный&lt;div&gt;файл&lt;/div&gt;" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="fpWWNVyRGe3Ij2_Fmz2Z-1" target="fpWWNVyRGe3Ij2_Fmz2Z-3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="340" y="520" as="sourcePoint" />
+            <mxPoint x="310" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fpWWNVyRGe3Ij2_Fmz2Z-3" value="&lt;code&gt;/home/alice/report.txt&lt;/code&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="240" y="450" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fpWWNVyRGe3Ij2_Fmz2Z-4" value="файловая система" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="265" y="550" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fpWWNVyRGe3Ij2_Fmz2Z-5" value="Накопитель" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="265" y="640" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fpWWNVyRGe3Ij2_Fmz2Z-7" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="fpWWNVyRGe3Ij2_Fmz2Z-3" target="fpWWNVyRGe3Ij2_Fmz2Z-4">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="247" y="390" as="sourcePoint" />
+            <mxPoint x="308" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fpWWNVyRGe3Ij2_Fmz2Z-8" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="fpWWNVyRGe3Ij2_Fmz2Z-4" target="fpWWNVyRGe3Ij2_Fmz2Z-5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="335" y="520" as="sourcePoint" />
+            <mxPoint x="335" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fpWWNVyRGe3Ij2_Fmz2Z-9" value="Виртуальный&lt;div&gt;файл&lt;/div&gt;" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="fpWWNVyRGe3Ij2_Fmz2Z-1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="257" y="380" as="sourcePoint" />
+            <mxPoint x="180" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fpWWNVyRGe3Ij2_Fmz2Z-10" value="&lt;font face=&quot;monospace&quot;&gt;/proc/meminfo&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="450" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fpWWNVyRGe3Ij2_Fmz2Z-11" value="ядро Linux" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="105" y="550" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fpWWNVyRGe3Ij2_Fmz2Z-12" value="Динамически формируемые данные" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="105" y="640" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fpWWNVyRGe3Ij2_Fmz2Z-13" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" source="fpWWNVyRGe3Ij2_Fmz2Z-10" target="fpWWNVyRGe3Ij2_Fmz2Z-11" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="87" y="390" as="sourcePoint" />
+            <mxPoint x="148" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fpWWNVyRGe3Ij2_Fmz2Z-14" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" source="fpWWNVyRGe3Ij2_Fmz2Z-11" target="fpWWNVyRGe3Ij2_Fmz2Z-12" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="175" y="520" as="sourcePoint" />
+            <mxPoint x="175" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fpWWNVyRGe3Ij2_Fmz2Z-15" value="&lt;font face=&quot;monospace&quot;&gt;/dev/null&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-40" y="450" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fpWWNVyRGe3Ij2_Fmz2Z-16" value="драйвер" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-35" y="550" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fpWWNVyRGe3Ij2_Fmz2Z-17" value="Обработка без хранения данных" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-35" y="640" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fpWWNVyRGe3Ij2_Fmz2Z-18" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" source="fpWWNVyRGe3Ij2_Fmz2Z-15" target="fpWWNVyRGe3Ij2_Fmz2Z-16" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-53" y="390" as="sourcePoint" />
+            <mxPoint x="8" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fpWWNVyRGe3Ij2_Fmz2Z-19" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" source="fpWWNVyRGe3Ij2_Fmz2Z-16" target="fpWWNVyRGe3Ij2_Fmz2Z-17" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="35" y="520" as="sourcePoint" />
+            <mxPoint x="35" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fpWWNVyRGe3Ij2_Fmz2Z-20" value="Файл&lt;div&gt;устройства&lt;/div&gt;" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="fpWWNVyRGe3Ij2_Fmz2Z-1" target="fpWWNVyRGe3Ij2_Fmz2Z-15">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="257" y="380" as="sourcePoint" />
+            <mxPoint x="180" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
