@@ -46,21 +46,40 @@ void serve(tcp::socket& socket, Processor& processor)
 	}
 }
 
-int main()
+int main(int argc, char* argv[])
 {
+	if (argc > 3)
+	{
+		std::cerr << "Usage: " << argv[0] << " [IPv4 address [port]]\n";
+		return 1;
+	}
+
 	try
 	{
-		constexpr unsigned short port = 5555;
+		auto address = argc >= 2 ? asio::ip::make_address_v4(argv[1])
+								 : asio::ip::address_v4::loopback();
+		unsigned short port = 5555;
+		if (argc == 3)
+		{
+			std::string_view argument(argv[2]);
+			unsigned int parsedPort = 0;
+			auto [end, error] = std::from_chars(argument.data(),
+				argument.data() + argument.size(),
+				parsedPort);
+			if (error != std::errc{} || end != argument.data() + argument.size() || parsedPort == 0 || parsedPort > 65535)
+			{
+				std::cerr << "Port must be an integer from 1 to 65535\n";
+				return 1;
+			}
+			port = static_cast<unsigned short>(parsedPort);
+		}
+
 		constexpr int sessionThreads = 4;
 		asio::io_context context;
-#if 0
-		tcp::acceptor acceptor(context, { asio::ip::address_v4::loopback(), port });
-#else
-		tcp::acceptor acceptor(context, { asio::ip::make_address_v4("172.29.18.58"), port });
-#endif
-		Processor processor(2);
+		tcp::acceptor acceptor(context, { address, port });
+		Processor processor(/*numWorkers*/ 2);
 		std::mutex acceptMutex;
-		std::cout << "Listening on 127.0.0.1:" << port << std::endl;
+		std::cout << "Listening on " << address.to_string() << ':' << port << std::endl;
 
 		auto sessionWorker = [&] {
 			for (;;)
